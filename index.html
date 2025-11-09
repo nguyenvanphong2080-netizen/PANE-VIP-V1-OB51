@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FF Menu</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div id="login-box" class="menu-box">
+    <h2>ĐĂNG NHẬP</h2>
+    <p>Câu hỏi Admin: <br> <b>Sinh tháng mấy?</b></p>
+    <input type="password" id="answer" placeholder="Nhập câu trả lời...">
+    <button onclick="checkLogin()">XÁC NHẬN</button>
+</div>
+
+<div id="main-menu" class="menu-box" style="display:none;">
+    <h3>FF VIP MENU</h3>
+
+    <div class="toggle">
+        <span>Sensitivity</span>
+        <input type="checkbox" class="fn">
+    </div>
+    <div class="toggle">
+        <span>Bám đầu</span>
+        <input type="checkbox" class="fn">
+    </div>
+    <div class="toggle">
+        <span>Không rung tâm</span>
+        <input type="checkbox" class="fn">
+    </div>
+    <div class="toggle">
+        <span>Pix lố đầu</span>
+        <input type="checkbox" class="fn">
+    </div>
+     <div class="toggle">
+        <span>Aimlock</span>
+        <input type="checkbox" class="fn">
+    </div>
+
+    <button class="close-btn" onclick="closeMenu()">ĐÓNG</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
